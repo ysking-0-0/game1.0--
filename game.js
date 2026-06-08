@@ -9,11 +9,11 @@ const C = { W: 375, H: 667, bins: { y: 140, w: 60, h: 72, gap: 6 }, trash: { top
 
 // ===================== 分类定义 =====================
 const cats = [
-  { id: 'recyclable', name: '可回收', color: '#2196F3', img: 'images/bins/bin_1.png' },
-  { id: 'wet',        name: '湿垃圾', color: '#8B4513', img: 'images/bins/bin_2.png' },
-  { id: 'harmful',    name: '有害',   color: '#F44336', img: 'images/bins/bin_3.png' },
-  { id: 'dry',        name: '干垃圾', color: '#9E9E9E', img: 'images/bins/bin_4.png' },
-  { id: 'other',      name: '其他',   color: '#2E7D32', img: 'images/bins/bin_5.png' }
+  { id: 'recyclable', name: '可回收', color: '#2196F3', img: 'images/bins/bin_1.webp' },
+  { id: 'wet',        name: '湿垃圾', color: '#8B4513', img: 'images/bins/bin_2.webp' },
+  { id: 'harmful',    name: '有害',   color: '#F44336', img: 'images/bins/bin_3.webp' },
+  { id: 'dry',        name: '干垃圾', color: '#9E9E9E', img: 'images/bins/bin_4.webp' },
+  { id: 'other',      name: '其他',   color: '#2E7D32', img: 'images/bins/bin_5.webp' }
 ];
 
 // ===================== 关卡配置 =====================
@@ -24,59 +24,59 @@ const levels = [
 
 // ===================== 垃圾数据 =====================
 const trashData = [
-  {id:'t01',name:'塑料瓶',cat:'recyclable',img:'images/trash/recyclable_1.png'},
-  {id:'t02',name:'旧T恤',cat:'recyclable',img:'images/trash/recyclable_2.png'},
-  {id:'t03',name:'杂志',cat:'recyclable',img:'images/trash/recyclable_3.png'},
-  {id:'t04',name:'牛奶盒',cat:'recyclable',img:'images/trash/recyclable_4.png'},
-  {id:'t05',name:'玻璃瓶',cat:'recyclable',img:'images/trash/recyclable_5.png'},
-  {id:'t06',name:'纸团',cat:'recyclable',img:'images/trash/recyclable_6.png'},
-  {id:'t07',name:'纸盒',cat:'recyclable',img:'images/trash/recyclable_7.png'},
-  {id:'t08',name:'运动鞋',cat:'recyclable',img:'images/trash/recyclable_8.png'},
-  {id:'t09',name:'塑料袋',cat:'recyclable',img:'images/trash/recyclable_9.png'},
-  {id:'t10',name:'发霉菜叶',cat:'wet',img:'images/trash/wet_1.png'},
-  {id:'t11',name:'变质糊状物',cat:'wet',img:'images/trash/wet_2.png'},
-  {id:'t12',name:'坏鸡蛋',cat:'wet',img:'images/trash/wet_3.png'},
-  {id:'t13',name:'玉米',cat:'wet',img:'images/trash/wet_4.png'},
-  {id:'t14',name:'腐烂番茄',cat:'wet',img:'images/trash/wet_5.png'},
-  {id:'t15',name:'西瓜皮',cat:'wet',img:'images/trash/wet_6.png'},
-  {id:'t16',name:'馊米饭',cat:'wet',img:'images/trash/wet_7.png'},
-  {id:'t17',name:'废灯泡',cat:'harmful',img:'images/trash/harmful_1.png'},
-  {id:'t18',name:'温度计',cat:'harmful',img:'images/trash/harmful_2.png'},
-  {id:'t19',name:'杀虫剂',cat:'harmful',img:'images/trash/harmful_3.png'},
-  {id:'t20',name:'过期电池',cat:'harmful',img:'images/trash/harmful_4.png'},
-  {id:'t21',name:'过期药',cat:'harmful',img:'images/trash/harmful_5.png'},
-  {id:'t22',name:'颜料桶',cat:'harmful',img:'images/trash/harmful_6.png'},
-  {id:'t23',name:'口香糖',cat:'dry',img:'images/trash/dry_1.png'},
-  {id:'t24',name:'骨头',cat:'dry',img:'images/trash/dry_2.png'},
-  {id:'t25',name:'带肉骨头',cat:'dry',img:'images/trash/dry_3.png'},
-  {id:'t26',name:'毛发',cat:'dry',img:'images/trash/dry_4.png'},
-  {id:'t27',name:'脏勺子',cat:'dry',img:'images/trash/dry_5.png'},
-  {id:'t28',name:'烟蒂',cat:'dry',img:'images/trash/dry_6.png'},
-  {id:'t29',name:'碎瓷片',cat:'dry',img:'images/trash/dry_7.png'},
-  {id:'t30',name:'脏手套',cat:'dry',img:'images/trash/dry_8.png'},
-  {id:'t31',name:'脏抹布',cat:'dry',img:'images/trash/dry_9.png'}
+  {id:'t01',name:'塑料瓶',cat:'recyclable',img:'images/trash/recyclable_1.webp'},
+  {id:'t02',name:'旧T恤',cat:'recyclable',img:'images/trash/recyclable_2.webp'},
+  {id:'t03',name:'杂志',cat:'recyclable',img:'images/trash/recyclable_3.webp'},
+  {id:'t04',name:'牛奶盒',cat:'recyclable',img:'images/trash/recyclable_4.webp'},
+  {id:'t05',name:'玻璃瓶',cat:'recyclable',img:'images/trash/recyclable_5.webp'},
+  {id:'t06',name:'纸团',cat:'recyclable',img:'images/trash/recyclable_6.webp'},
+  {id:'t07',name:'纸盒',cat:'recyclable',img:'images/trash/recyclable_7.webp'},
+  {id:'t08',name:'运动鞋',cat:'recyclable',img:'images/trash/recyclable_8.webp'},
+  {id:'t09',name:'塑料袋',cat:'recyclable',img:'images/trash/recyclable_9.webp'},
+  {id:'t10',name:'发霉菜叶',cat:'wet',img:'images/trash/wet_1.webp'},
+  {id:'t11',name:'变质糊状物',cat:'wet',img:'images/trash/wet_2.webp'},
+  {id:'t12',name:'坏鸡蛋',cat:'wet',img:'images/trash/wet_3.webp'},
+  {id:'t13',name:'玉米',cat:'wet',img:'images/trash/wet_4.webp'},
+  {id:'t14',name:'腐烂番茄',cat:'wet',img:'images/trash/wet_5.webp'},
+  {id:'t15',name:'西瓜皮',cat:'wet',img:'images/trash/wet_6.webp'},
+  {id:'t16',name:'馊米饭',cat:'wet',img:'images/trash/wet_7.webp'},
+  {id:'t17',name:'废灯泡',cat:'harmful',img:'images/trash/harmful_1.webp'},
+  {id:'t18',name:'温度计',cat:'harmful',img:'images/trash/harmful_2.webp'},
+  {id:'t19',name:'杀虫剂',cat:'harmful',img:'images/trash/harmful_3.webp'},
+  {id:'t20',name:'过期电池',cat:'harmful',img:'images/trash/harmful_4.webp'},
+  {id:'t21',name:'过期药',cat:'harmful',img:'images/trash/harmful_5.webp'},
+  {id:'t22',name:'颜料桶',cat:'harmful',img:'images/trash/harmful_6.webp'},
+  {id:'t23',name:'口香糖',cat:'dry',img:'images/trash/dry_1.webp'},
+  {id:'t24',name:'骨头',cat:'dry',img:'images/trash/dry_2.webp'},
+  {id:'t25',name:'带肉骨头',cat:'dry',img:'images/trash/dry_3.webp'},
+  {id:'t26',name:'毛发',cat:'dry',img:'images/trash/dry_4.webp'},
+  {id:'t27',name:'脏勺子',cat:'dry',img:'images/trash/dry_5.webp'},
+  {id:'t28',name:'烟蒂',cat:'dry',img:'images/trash/dry_6.webp'},
+  {id:'t29',name:'碎瓷片',cat:'dry',img:'images/trash/dry_7.webp'},
+  {id:'t30',name:'脏手套',cat:'dry',img:'images/trash/dry_8.webp'},
+  {id:'t31',name:'脏抹布',cat:'dry',img:'images/trash/dry_9.webp'}
 ];
 
 // ===================== 表情映射（虚化处理后的人物表情） =====================
 const exprImgs = {
-  correct:  'images/faces/blur_correct.png',   // 03-开心愉悦（抿嘴微笑）
-  combo:    'images/faces/blur_combo.png',     // 08-开怀大笑（张嘴大笑）
-  wrong:    'images/faces/blur_wrong.png',     // 01-委屈难过（眼角有泪）
-  angry:    'images/faces/blur_angry.png',     // 05-愤怒暴躁（眉头紧皱）
-  shocked:  'images/faces/blur_shocked.png',   // 02-震惊受惊（瞪眼张嘴）
-  confused: 'images/faces/blur_confused.png',  // 06-疑惑困惑（歪头问号）
-  win:      'images/faces/blur_win.png',       // 09-俏皮得意（眨眼挥手）
-  lose:     'images/faces/blur_lose.png',      // 04-嚎啕大哭（泪流满面）
-  idle:     'images/faces/blur_idle.png'       // 07-无奈沮丧（叹气摊手）
+  correct:  'images/faces/blur_correct.webp',   // 03-开心愉悦（抿嘴微笑）
+  combo:    'images/faces/blur_combo.webp',     // 08-开怀大笑（张嘴大笑）
+  wrong:    'images/faces/blur_wrong.webp',     // 01-委屈难过（眼角有泪）
+  angry:    'images/faces/blur_angry.webp',     // 05-愤怒暴躁（眉头紧皱）
+  shocked:  'images/faces/blur_shocked.webp',   // 02-震惊受惊（瞪眼张嘴）
+  confused: 'images/faces/blur_confused.webp',  // 06-疑惑困惑（歪头问号）
+  win:      'images/faces/blur_win.webp',       // 09-俏皮得意（眨眼挥手）
+  lose:     'images/faces/blur_lose.webp',      // 04-嚎啕大哭（泪流满面）
+  idle:     'images/faces/blur_idle.webp'       // 07-无奈沮丧（叹气摊手）
 };
 
 // ===================== 背景图映射 =====================
 const bgImgs = {
-  1:'images/backgrounds/bg_1.png', 2:'images/backgrounds/bg_2.png',
-  3:'images/backgrounds/bg_3.png', 4:'images/backgrounds/bg_4.png',
-  5:'images/backgrounds/bg_5.png', 6:'images/backgrounds/bg_6.png',
-  7:'images/backgrounds/bg_7.png', 8:'images/backgrounds/bg_8.png',
-  9:'images/backgrounds/bg_9.png'
+  1:'images/backgrounds/bg_1.webp', 2:'images/backgrounds/bg_2.webp',
+  3:'images/backgrounds/bg_3.webp', 4:'images/backgrounds/bg_4.webp',
+  5:'images/backgrounds/bg_5.webp', 6:'images/backgrounds/bg_6.webp',
+  7:'images/backgrounds/bg_7.webp', 8:'images/backgrounds/bg_8.webp',
+  9:'images/backgrounds/bg_9.webp'
 };
 
 // ===================== Canvas & Context =====================
@@ -161,9 +161,9 @@ function preloadAll() {
   trashData.forEach(t => loadImg(t.img));
   Object.values(exprImgs).forEach(p => loadImg(p));
   Object.values(bgImgs).forEach(p => loadImg(p));
-  loadImg('images/ui/truck_1.png');
-  loadImg('images/faces/blur_idle.png');
-  loadImg('images/drag_hand.png'); // 拖拽手
+  loadImg('images/ui/truck_1.webp');
+  loadImg('images/faces/blur_idle.webp');
+  loadImg('images/drag_hand.webp'); // 拖拽手
 
   // 预加载音效
   loadAudio('audio/click.mp3');
@@ -341,7 +341,7 @@ function renderGame() {
   const truckW = 40, truckH = 28;
   const truckX = bx + bw * p - truckW;
   const truckCenterY = by + bh / 2 - truckH / 2 - 2; // 车底离道路线 2px
-  const truckImg = imgCache['images/ui/truck_1.png'];
+  const truckImg = imgCache['images/ui/truck_1.webp'];
   if (truckImg && truckImg.loaded) {
     ctx.save();
     ctx.translate(truckX + truckW / 2, truckCenterY + truckH / 2);
@@ -403,7 +403,7 @@ function renderGame() {
   if (drag) {
     drawTrashItem(drag, true);
     // 手覆盖在垃圾上方
-    const handImg = imgCache['images/drag_hand.png'];
+    const handImg = imgCache['images/drag_hand.webp'];
     if (handImg && handImg.loaded) {
       const handW = 36, handH = 36;
       ctx.drawImage(handImg, drag.x + drag.w / 2 - handW / 2, drag.y - handH + 8, handW, handH);
